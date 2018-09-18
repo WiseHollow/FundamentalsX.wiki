@@ -29,4 +29,4 @@ Here you can find the latest information related to the FundamentalsX plugin ser
 * FundamentalsXCombat
 * FundamentalsXPrime
 
-If you run into any trouble, please post in the [SpigotMC discussion thread](https://www.spigotmc.org/resources/fundamentalsx.30665/) before leaving a review. I am happy to update, and add features.
+If you run into any trouble, please post in the [SpigotMC discussion thread](https://www.spigotmc.org/resources/fundamentalsx.30665/) or report an [issue](https://github.com/WiseHollow/FundamentalsX/issues) here. I am happy to update, and add features.
