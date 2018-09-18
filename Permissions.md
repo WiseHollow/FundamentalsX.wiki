@@ -2,11 +2,12 @@ Listed below are the permissions for each individual FundamentalsX plugin.
 
 FundamentalsX
 ```yml
-Fundamentals.Admin:
+      Fundamentals.Admin:
                description: Gives access to all Admin commands.
                default: op
                children:
                      Fundamentals.Moderator.*: true
+                     Fundamentals.Enderchest.Other.Edit: true
                      Fundamentals.Kill: true
                      Fundamentals.Burn: true
                      Fundamentals.Smite: true
@@ -34,6 +35,7 @@ Fundamentals.Admin:
                      Fundamentals.Kits.*: true
                      Fundamentals.Enchant: true
                      Fundamentals.Workbench: true
+                     Fundamentals.Enderchest: true
                      Fundamentals.TPToggle: true
                      Fundamentals.Time.Change: true
                      Fundamentals.Sudo: true
@@ -54,6 +56,7 @@ Fundamentals.Admin:
                      Fundamentals.Time: true
                      Fundamentals.Weather: true
                      Fundamentals.InvSee: true
+                     Fundamentals.Enderchest.Other: true
                      Fundamentals.Nametag: true
                      Fundamentals.Mute: true
                      Fundamentals.SetWarp: true
@@ -280,6 +283,15 @@ Fundamentals.Admin:
                default: op
       Fundamentals.DelHome:
                description: Delete a sethome of choice.
+               default: op
+      Fundamentals.Enderchest:
+               description: Pull up a virtual enderchest.
+               default: op
+      Fundamentals.Enderchest.Other:
+               description: Pull up a virtual enderchest for a different player.
+               default: op
+      Fundamentals.Enderchest.Other.Edit:
+               description: Edit other players enderchest.
                default: op
       Fundamentals.Workbench:
                description: Pull up a virtual workbench.
