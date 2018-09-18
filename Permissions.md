@@ -321,3 +321,9 @@ FundamentalsXEconomy
                description: Manage other players wallet.
                default: op
 ```
+FundamentalsXPrime
+```yml
+      Fundamentals.Hat:
+               description: Set the item in your hand as your hat.
+               default: op
+```
