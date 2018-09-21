@@ -311,6 +311,9 @@ FundamentalsXCombat
       Fundamentals.HeadDrop:
                description: When you kill a player, there will be a chance of a head to drop.
                default: false
+      Fundamentals.EnablePvP:
+               description: New players can use this to enable pvp before the timer ends.
+               default: true
 ```
 FundamentalsXAntiGrief
 ```yml
