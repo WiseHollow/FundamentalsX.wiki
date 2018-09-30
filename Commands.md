@@ -90,7 +90,3 @@ Balance [player] (View a player's money balance)
 Bal [player] (View a player's money balance)
 Pay [player] [amount] (Send money to another player)
 ```
-FundamentalsXPrime
-```yml
-None
-```
