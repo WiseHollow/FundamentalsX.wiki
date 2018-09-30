@@ -4,7 +4,7 @@ Welcome to the FundamentalsX wiki!
 
 Fundamentals is a plugin that provides its users with a variety of useful commands and features.
 
-**Some of the features include:**
+### Some of the features include:
 1. Emoji Chat
 1. Players kits and first join kits.
 1. Simple player-to-player teleport requests.
