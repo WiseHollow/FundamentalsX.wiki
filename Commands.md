@@ -1,7 +1,7 @@
 There is a vast amount of features in FundamentalsX. Most of these features are based on some sort of command. Here is a list of commands and a brief explanation of them. 
 
 FundamentalsX
-```yml
+```
 AFK (Set yourself as "away from keyboard")
 Back (Go back to the last place you were before you teleported)
 Ban [player] [reason] (Ban a player from your server)
@@ -54,7 +54,7 @@ Speed [player] (Set a player's walk/fly speed)
 Stop [minutes] (Stop the server in a specified amount of time)
 Sudo [player] [command] (Force a player to run a command)
 Sun (Set the weather to sunny)
-TP [player] [opt: player] (Teleport yourself or another to a player)
+TP [player] [optional: player] (Teleport yourself or another to a player)
 TPA [player] (Request teleportation to a player)
 TPAccept (Accept the latest teleportation request)
 TPDeny (Deny the latest teleportation request)
