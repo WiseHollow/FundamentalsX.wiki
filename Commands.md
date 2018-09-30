@@ -21,6 +21,7 @@ GM [survival|creative|adventure|spectator] [player] (Update the gamemode of a pl
 GameMode [survival|creative|adventure|spectator] [player] (Update the gamemode of a player)
 Give [player] [material] [amount] (Give a player an amount of an item)
 God [player] (Toggle godmode for a player)
+Hat (Uses the block/item in your hand as a helmet)
 Heal [player] (Restore a player's health)
 Home [name] (Teleport to a sethome)
 I [material] [amount] (Give yourself an amount of an item)
