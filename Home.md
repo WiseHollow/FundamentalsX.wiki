@@ -14,6 +14,20 @@ Fundamentals is a plugin that provides its users with a variety of useful comman
 1. Instant nametags.
 1. Weather Control
 1. Player mentions with chatting @PlayerName
+1. Auto-parsing emojis. 
+
+```
+❤
+★
+ಠ_ಠ
+(•‿•)
+(-‿◦)
+(＾▽＾)
+(ᗒᗨᗕ)
+(´･ω･`)
+(╥﹏╥)
+And many more~
+```
 
 **FAQ:**
 * Why use this instead of Essentials? FundamentalsX is being updated frequently and already includes features that Essentials does not have. FundamentalsX will always be updated for new versions of Spigot Minecraft.
