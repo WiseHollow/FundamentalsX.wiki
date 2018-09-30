@@ -34,6 +34,7 @@ And many more~
 * Why use this instead of Essentials? FundamentalsX is being updated frequently and already includes features that Essentials does not have. FundamentalsX will always be updated for new versions of Spigot Minecraft.
 * What should I do if there is a feature I want? Go ahead and request the feature in the discussions. Chances are that I would be happy to add it. Please do not request features by leaving a negative review.
 * Do you have a demonstration video? Not currently. If anyone makes one and shares with me, I'll gladly add the video to this page.
+* How do I change the language to another supported language? Go into config.yml and make your change, and follow up with the command '/fundamentals resetLanguage'.
 
 Here you can find the latest information related to the FundamentalsX plugin series. The current set of plugins created and supported are listed below.
 
