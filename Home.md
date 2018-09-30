@@ -16,6 +16,7 @@ Fundamentals is a plugin that provides its users with a variety of useful comman
 1. Player mentions with chatting @PlayerName
 1. Auto-parsing emojis. 
 
+### Examples of Emojis that are auto-parsed.
 ```
 ❤
 ★
