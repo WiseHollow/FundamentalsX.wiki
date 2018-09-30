@@ -120,6 +120,9 @@ FundamentalsX
       Fundamentals.Feed.Other:
                description: Fill a players food bar.
                default: op
+      Fundamentals.Hat:
+               description: Set the item in your hand as your hat.
+               default: op
       Fundamentals.Heal:
                description: Heal and feed a player to full health.
                default: op
@@ -334,11 +337,5 @@ FundamentalsXEconomy
                default: op
       Fundamentals.Econ:
                description: Manage other players wallet.
-               default: op
-```
-FundamentalsXPrime
-```yml
-      Fundamentals.Hat:
-               description: Set the item in your hand as your hat.
                default: op
 ```
