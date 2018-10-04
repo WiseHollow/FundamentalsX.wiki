@@ -89,5 +89,6 @@ FundamentalsXEconomy
 Econ [set|give|take] [player] [amount] (Adjust a player's balance by an amount)
 Balance [player] (View a player's money balance)
 Bal [player] (View a player's money balance)
+BalTop (Check who has the top 10 balance amounts)
 Pay [player] [amount] (Send money to another player)
 ```
