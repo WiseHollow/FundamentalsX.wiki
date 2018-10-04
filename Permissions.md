@@ -329,6 +329,9 @@ FundamentalsXEconomy
       Fundamentals.Balance:
                description: Check your cash balance.
                default: op
+      Fundamentals.Balance.Top:
+               description: Check the top 10 balance amounts.
+               default: op
       Fundamentals.Pay:
                description: Can pay money to other players.
                default: op
