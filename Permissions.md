@@ -63,6 +63,7 @@ FundamentalsX
                      Fundamentals.DelWarp: true
                      Fundamentals.Warp: true
                      Fundamentals.Warps.*: true
+                     Fundamentals.Nickname.Other: true
       Fundamentals.Poweruser:
                description: Gives access to all Power-User commands.
                default: op
@@ -169,6 +170,12 @@ FundamentalsX
                default: op
       Fundamentals.Message:
                description: Send or reply a message to someone.
+               default: op
+      Fundamentals.Nickname:
+               description: Assign yourself a nickname.
+               default: op
+      Fundamentals.Nickname.Other:
+               description: Assign someone else a nickname.
                default: op
       Fundamentals.Nuke:
                description: Start spawning creepers above a player.
