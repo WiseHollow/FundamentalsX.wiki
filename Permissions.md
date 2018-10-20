@@ -14,6 +14,7 @@ FundamentalsX
       Fundamentals.Nuke: true
       Fundamentals.GameMode: true
       Fundamentals.GameMode.Other: true
+      Fundamentals.GameModes.*: true
       Fundamentals.Fly: true
       Fundamentals.Fly.Other: true
       Fundamentals.Heal: true
@@ -139,6 +140,9 @@ FundamentalsX
   Fundamentals.GameMode:
     description: Use the command to update your gamemode.
     default: op
+  Fundamentals.GameMode.Other:
+    description: Change a players GameMode.
+    default: op
   Fundamentals.GameModes.*:
     description: Change your GameMode.
     default: op
@@ -147,9 +151,6 @@ FundamentalsX
       Fundamentals.GameModes.Creative: true
       Fundamentals.GameModes.Adventure: true
       Fundamentals.GameModes.Spectator: true
-  Fundamentals.GameMode.Other:
-    description: Change a players GameMode.
-    default: op
   Fundamentals.Give:
     description: Spawn an item for a player.
     default: op
