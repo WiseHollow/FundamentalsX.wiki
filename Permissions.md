@@ -65,6 +65,7 @@ FundamentalsX
       Fundamentals.Warp: true
       Fundamentals.Warps.*: true
       Fundamentals.Nickname.Other: true
+      Fundamentals.Broadcast: true
   Fundamentals.Poweruser:
     description: Gives access to all Power-User commands.
     default: op
@@ -99,6 +100,9 @@ FundamentalsX
     default: op
     children:
       Fundamentals.Back: true
+  Fundamentals.Broadcast:
+    description: Tell all players on the server a message.
+    default: op
   Fundamentals.Butcher:
     description: Kill all monsters and or animals
     default: op
