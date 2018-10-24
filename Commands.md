@@ -5,6 +5,7 @@ FundamentalsX
 AFK (Set yourself as "away from keyboard")
 Back (Go back to the last place you were before you teleported)
 Ban [player] [reason] (Ban a player from your server)
+Broadcast [message] (Send a public broadcast to all players)
 Burn [player] [time] (Set a player on fire for a specified time)
 Butcher [all|type] (Kill all of a kind of entity)
 CLS (Clear the chat for all players)
