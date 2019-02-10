@@ -45,8 +45,8 @@ FundamentalsX
     default: op
     children:
       Fundamentals.Player.*: true
-      Fundamentals.Teleport: true
-      Fundamentals.Teleport.Other: true
+      Fundamentals.TP: true
+      Fundamentals.TP.Other: true
       Fundamentals.Jail: true
       Fundamentals.Seen: true
       Fundamentals.Who: true
@@ -134,6 +134,9 @@ FundamentalsX
     default: op
   Fundamentals.Heal.Other:
     description: Heal and feed a player to full health.
+    default: op
+  Fundamentals.Fireball:
+    description: Shoot a fireball.
     default: op
   Fundamentals.Fly:
     description: Toggle your flying state.
